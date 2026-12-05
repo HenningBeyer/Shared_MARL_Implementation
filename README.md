@@ -36,7 +36,7 @@ Install the core libraries listed in [`requirements.txt`](requirements.txt) (con
 pip install -r requirements.txt
 ```
 
-## Attribution & Related Frameworks
+## Attribution & Third-Party Licenses
 
-- Algorithm baseline structures are inspired by [JAXMARL](https://github.com/FLAIROx/JaxMARL).
-- Environment modularity and typed state/observation structures follow [Jumanji](https://github.com/instadeepai/jumanji) conventions.
+- Files under `baselines/` are adapted from [JaxMARL](https://github.com/bold-lab-ai/JaxMARL) (formerly `FLAIROx/JaxMARL`) and [PureJaxRL](https://github.com/luchris429/purejaxrl), both licensed under the Apache License 2.0. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`THIRD_PARTY_LICENSES/Apache-2.0.txt`](THIRD_PARTY_LICENSES/Apache-2.0.txt) for full license terms and modification notices.
+- Environment modularity and typed state/observation structures follow [Jumanji](https://github.com/instadeepai/jumanji) conventions (Apache-2.0).
