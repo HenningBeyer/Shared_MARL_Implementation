@@ -1,5 +1,10 @@
 # Shared MARL Implementation
 
+[![Smoke Tests](https://github.com/HenningBeyer/Shared_MARL_Implementation/actions/workflows/smoke.yml/badge.svg)](https://github.com/HenningBeyer/Shared_MARL_Implementation/actions/workflows/smoke.yml)
+![Status: WIP Prototype](https://img.shields.io/badge/status-WIP%20prototype-D97706?style=flat)
+[![License: MIT](https://img.shields.io/github/license/HenningBeyer/Shared_MARL_Implementation?style=flat)](LICENSE)
+![JAX / MARL](https://img.shields.io/badge/JAX-MARL-00A67E?style=flat)
+
 > **Status:** Work-in-progress research prototype shared with colleagues to document the design and early implementation of a JAX-based multi-agent reinforcement learning (MARL) swimmer environment and baseline algorithms.
 
 This repository sketches a JAX-native MARL framework combining [JAXMARL](https://github.com/FLAIROx/JaxMARL)-style algorithm baselines with [Jumanji](https://github.com/instadeepai/jumanji)-style modular physics environments for microswimmer / active-particle control.
