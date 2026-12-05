@@ -65,6 +65,6 @@
 # α-rank https://arxiv.org/pdf/1903.01373
 # ResponseGraphUCB: https://proceedings.neurips.cc/paper_files/paper/2019/file/510f2318f324cf07fce24c3a4b89c771-Paper.pdf
 # Melting Pot Evaluation Protocol... https://proceedings.mlr.press/v139/leibo21a/leibo21a.pdf
-    -
+# -
 """ TODO: We definitely need hydra and yaml files to manage all those parameters. BenchMARL, Mava, and TorchRL do this too. """
 """ TODO: it will be interesting to have GNNs, RNNs, and CNNs for these simulations --> They can provide a lot of performance for the agents. """

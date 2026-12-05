@@ -36,7 +36,8 @@ class NoLaserUpdateGroupFn(abc.ABC):
 
 class SimplifiedLaser2D(LaserGroupUpdateFn):
 
-    def step(self, ...)
+    def step(self, *args, **kwargs):
+        raise NotImplementedError("SimplifiedLaser2D.step is not yet implemented.")
 
 class RealisticLaser2D(LaserGroupUpdateFn):
     pass

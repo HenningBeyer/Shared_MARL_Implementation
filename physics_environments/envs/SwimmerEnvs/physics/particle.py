@@ -123,4 +123,4 @@ class SelfPropelledSphereParticle2DGetUpdateFn(ParticleGroupGetUpdateFn):
         drdt = 1/self.gamma_t*F_net + jnp.sqrt(2*self.k_b*self.T)*self.xi_t
 
 
-epsilon_vect = 4*jnp.pi*${env.physics_consts.dyn_viscosity}*r
+# TODO: epsilon_vect = 4*jnp.pi*${env.physics_consts.dyn_viscosity}*r
