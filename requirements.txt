@@ -1,0 +1,13 @@
+# Core JAX / MARL / Environment dependencies inferred from repository imports
+chex
+distrax
+flax
+hydra-core
+jax
+jaxmarl
+jumanji
+matplotlib
+numpy
+omegaconf
+optax
+wandb
